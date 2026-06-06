@@ -31,7 +31,7 @@ window.PORTFOLIO_DATA = {
       email: "mgkishoremanju@gmail.com",
       phone: "+91-9042-3040-59",
       location: "Kanchipuram, Tamil Nadu",
-      linkedinUrl: "https://linkedin.com"
+      linkedinUrl: "https://www.linkedin.com/in/kishore-manju-gunasekaran-b7b625312/"
     }
   },
 
